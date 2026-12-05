@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fa;
+    color: #333;
+}
+
+header {
+    background: #243b55;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+section h2 {
+    color: #243b55;
+    margin-bottom: 15px;
+}
+
+section p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+#about, #contact {
+    background: white;
+}
+
+#skills {
+    background: #e6edf5;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+contact form {
+    max-width: 450px;
+    margin: 25px auto;
+    padding: 25px;
+    background: #f4f6fa;
+    border-radius: 10px;
+}
+
+#contact input,
+#contact textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+#contact textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+#contact button {
+    padding: 12px 25px;
+    background: #243b55;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#contact button:hover {
+    background: #365675;
+}
+
+.admin {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #f4f6fa;
+    border-radius: 10px;
+}
+
+.admin input {
+    padding: 10px;
+    margin: 10px;
+}
+dark-mode {
+    background: #1e293b;
+    color: white;
+}
+
+.dark-mode header {
+    background: #0f172a;
+}
+
+.dark-mode section {
+    background: #1e293b;
+    color: white;
+}
+
+.dark-mode section h2 {
+    color: #93c5fd;
+}
+
+.dark-mode #skills {
+    background: #334155;
+}
+
+.dark-mode #about,
+.dark-mode #contact {
+    background: #1e293b;
+}
+
+.dark-mode #contact form,
+.dark-mode .admin {
+    background: #334155;
+}
+
+.dark-mode .contact-card {
+    background: #334155;
+    color: white;
+}

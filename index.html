@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>My Portfolio</h1>
+        <button id="themeToggle">Change Theme</button>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="home">
+        <h2>Hello, I'm a Computer Engineering Student</h2>
+        <p>Welcome to my personal portfolio website.</p>
+    </section>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I am a computer engineering student interested in learning programming and web development.</p>
+    </section>
+
+    <section id="skills">
+        <h2>My Skills</h2>
+        <p>HTML | CSS | JavaScript | C | Python</p>
+    </section>
+
+    <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Have a question? Send me a message!</p>
+
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name" required>
+
+        <input type="email" id="email" placeholder="Your Email" required>
+
+        <textarea id="message" placeholder="Your Message" required></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+
+    <p id="successMessage"></p>
+
+    <div class="admin">
+        <h3>Admin Login</h3>
+        <input type="password" id="adminPassword" placeholder="Enter Admin Password">
+        <button onclick="adminLogin()">Login</button>
+
+        <div id="responses" style="display: none;">
+            <h3>Received Messages</h3>
+            <div id="responseList"></div>
+        </div>
+    </div>
+</section>
+  <script src="script.js"></script>
+</body>
+</html>
