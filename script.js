@@ -63,7 +63,7 @@ function showResponses() {
 
             div.innerHTML = `
                 <h4>${response["Name"]}</h4>
-                <p>Email: ${response.Email}</p>
+                <p>Email: ${response["Email "]}</p>
                 <p>Message: ${response["Message"]}</p>
                 <p>Date: ${response["Date & Time"]}</p>
                 <hr>
