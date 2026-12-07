@@ -47,29 +47,33 @@ function adminLogin() {
 }
 
 function showResponses() {
-    const responses = JSON.parse(localStorage.getItem("responses")) || [];
-    const responseList = document.getElementById("responseList");
+    window.displayResponses = function(responses) {
+        const responseList = document.getElementById("responseList");
+        responseList.innerHTML = "";
 
-    responseList.innerHTML = "";
+        if (responses.length === 0) {
+            responseList.textContent = "No messages received yet.";
+            return;
+        }
 
-    if (responses.length === 0) {
-        responseList.textContent = "No messages received yet.";
-        return;
-    }
+        responses.forEach(function(response) {
+            const div = document.createElement("div");
 
-    responses.forEach(function(response) {
-        const div = document.createElement("div");
+            div.innerHTML = `
+                <h4>${response["Name"]}</h4>
+                <p>Email: ${response["Email"]}</p>
+                <p>Message: ${response["Message"]}</p>
+                <p>Date: ${response["Date & Time"]}</p>
+                <hr>
+            `;
 
-        div.innerHTML = `
-            <h4>${response.name}</h4>
-            <p>Email: ${response.email}</p>
-            <p>Message: ${response.message}</p>
-            <p>Date: ${response.date}</p>
-            <hr>
-        `;
+            responseList.appendChild(div);
+        });
+    };
 
-        responseList.appendChild(div);
-    });
+    const script = document.createElement("script");
+    script.src = SCRIPT_URL + "?callback=displayResponses";
+    document.body.appendChild(script);
 }
 const themeToggle = document.getElementById("themeToggle");
 
