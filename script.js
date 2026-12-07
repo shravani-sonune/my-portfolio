@@ -48,7 +48,7 @@ function adminLogin() {
 
 function showResponses() {
     window.displayResponses = function(responses) {
-        console.log(response);
+        
         const responseList = document.getElementById("responseList");
         responseList.innerHTML = "";
 
@@ -58,6 +58,7 @@ function showResponses() {
         }
 
         responses.forEach(function(response) {
+            console.log(response);
             const div = document.createElement("div");
 
             div.innerHTML = `
