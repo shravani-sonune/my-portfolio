@@ -58,7 +58,7 @@ function showResponses() {
         }
 
         responses.forEach(function(response) {
-            console.log(response);
+            
             const div = document.createElement("div");
 
             div.innerHTML = `
